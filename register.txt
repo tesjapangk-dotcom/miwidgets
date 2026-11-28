@@ -15,75 +15,75 @@ that persists across sessions.
 - Do not change the HTML, CSS, JavaScript or design.
 - For Quiz, Secret Message and News list, put the user's images or the article photos in `data.images` as base64 data URIs. Reference each image by its key in `data.questions[].image`, `data.message.image` or `data.items[].image`. Replace the 30px placeholders. If no image is supplied, omit the image reference.
 - The templates are in Japanese by default. When the user writes in English, set `lang` to 'en' in `data` if it has one, and write every string in `data` in English.
-- Before each use, fetch https://miwidgets.com/version.txt. If the number has changed since you last fetched the templates, fetch them again.
+- Before each use, fetch https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/version.txt. If the number has changed since you last fetched the templates, fetch them again.
 
 ## Templates
 
 Weather — one day of weather, plus the forecast every 6 hours
-https://miwidgets.com/template/weather.html
+https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/template/weather.html
 
 Transit directions — a route and what to do next, based on the current time
-https://miwidgets.com/template/route.html
+https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/template/route.html
 
 Stock chart — profit and loss over time as a line chart, with a legend per holding
-https://miwidgets.com/template/assets.html
+https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/template/assets.html
 
 Quiz — a multiple-choice quiz app
-https://miwidgets.com/template/quiz.html
+https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/template/quiz.html
 
 News list — articles with a title, summary, time and photo; the time shows as "2 hours ago" and so on; the photo credit shows only with a photo; tap an article to open it (links open only in the Muse smartphone app, not on PC; for PC users, also write the article URLs in your normal chat message, outside the widget); set large to true to show the first article's photo large at the top
-https://miwidgets.com/template/news.html
+https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/template/news.html
 
 Avatar turn (キャラの一回転) — When the user says 「一回転して」 or “spin around”, show the current Muse avatar making one full turn in one second. Generate new artwork showing twelve views of the user's configured Muse avatar, using its image as the reference (Dolly by default). The embedded Wolly artwork is a demo. If the reference is unavailable, ask for the avatar image. Generate a transparent sprite sheet from the reference: 4 columns by 3 rows of equal square cells in reading order, front at 0 degrees then 30, 60, ... 330 degrees around the vertical axis. Keep the pose, scale, camera and foot baseline fixed. Export the entire sheet as a WebP of at most 600,000 bytes (600 KB). If larger, lower the WebP quality and recheck the file size before Base64 encoding. Embed the resulting WebP in data.sheet as a base64 data URL and set data.name to the avatar's name. Generate the art before rendering the widget.
-https://miwidgets.com/template/avatar_turn.html
+https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/template/avatar_turn.html
 
 Calendar (bookings) — one month, with a mark (◯ △ x -) or up to 2 characters on each day
-https://miwidgets.com/template/calendar.html
+https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/template/calendar.html
 
 Calendar (events) — one month with a small dot under each day that has events, one dot per calendar color (up to 3); tap a day to list its events below the calendar with start and end times and a color dot; give each event a date, optional start and end times (leave them out for all-day events), a title and an optional calendar name with its color; maps directly from Google Calendar events
-https://miwidgets.com/template/calendar_events.html
+https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/template/calendar_events.html
 
 Time slots — 7 days × times (every 15, 30 or 60 minutes), with a mark (◯ △ x -) or up to 2 characters in each slot
-https://miwidgets.com/template/time_slots.html
+https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/template/time_slots.html
 
 Timetable — one day of events on an hourly timeline like Google Calendar's day view; up to 2 events can overlap and are shown side by side; all-day events go above the timeline; times up to '29:00' (5 AM the next day); the range fits the events by the hour unless from and to are set; tap an event to see its name and time
-https://miwidgets.com/template/timetable.html
+https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/template/timetable.html
 
 Analog clock — an analog clock with a second hand
-https://miwidgets.com/template/clock.html
+https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/template/clock.html
 
 Bar chart — a title and values per item as bars, any number of series side by side, each with an optional color; tap an item to see its values
-https://miwidgets.com/template/bar.html
+https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/template/bar.html
 
 Horizontal bar chart — a title and values per item as horizontal bars, with item names on the left and values at the bar ends; any number of series stacked under each item, each with an optional color; negative values extend to the left; tap an item to see its full name and values
-https://miwidgets.com/template/horizontal_bar.html
+https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/template/horizontal_bar.html
 
 Line chart — a title and values over time as lines, any number of series, each with an optional color; tap a point to see its values
-https://miwidgets.com/template/line.html
+https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/template/line.html
 
 Stacked area chart — a title and values over time as areas stacked from the bottom, so the top edge is the total; any number of series, each with an optional color; values must be 0 or more; tap a point to see each value and the total
-https://miwidgets.com/template/stacked_area.html
+https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/template/stacked_area.html
 
 Pie chart — a title and values per item as slices of a circle, each with an optional color; shares are worked out from the total; names and shares go inside the slices or on leader lines, with a table of values below; tap a slice to highlight it
-https://miwidgets.com/template/pie.html
+https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/template/pie.html
 
 Scatter plot — a title, axis names and units, and points as [x, y] pairs in one or more groups; two or more groups get colors and a legend; write a point as { name, x, y } to show its name next to it (names never overlap; hidden ones appear on tap); tap a point to see its values
-https://miwidgets.com/template/scatter.html
+https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/template/scatter.html
 
 Positioning map — a title, words for both ends of two crossing axes, and items placed from -5 to 5 on each axis as colored circles with their names inside; circles are nudged apart so they never overlap, staying in the same quadrant; tap a circle to see its name
-https://miwidgets.com/template/position_map.html
+https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/template/position_map.html
 
 Ranking — a title and values per item, sorted from largest to smallest and shown as horizontal bars; 1st to 3rd get gold, silver and bronze ribbons; equal values share a rank
-https://miwidgets.com/template/ranking.html
+https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/template/ranking.html
 
 Bar chart race — animate rankings over time with a shared list of times. Define each label and optional image once per series, with its values in time order. Set order to 'asc' for lowest first or 'desc' (default) for highest first. Shows 10 rows by default, up to 15. Includes pause, play and replay controls.
-https://miwidgets.com/template/bar_chart_race.html
+https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/template/bar_chart_race.html
 
 Data sheet — rows and columns as a table or a two-column list; viewers can sort by a column and choose which columns to show
-https://miwidgets.com/template/sheet.html
+https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/template/sheet.html
 
 Omikuji fortune — a Japanese fortune-slip app
-https://miwidgets.com/template/omikuji.html
+https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/template/omikuji.html
 
 Secret message — a message that opens with a 6-digit passcode
-https://miwidgets.com/template/secret.html
+https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/template/secret.html

@@ -7,10 +7,10 @@ Muse のチャット吹き出し内で使える HTML ウィジェットのテン
 Muse に次のように送ります。
 
 ```
-miwidgets.com/register.txt のウィジェットを登録して
+https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/register.txt のウィジェットを登録して
 ```
 
-Muse は [register.txt](register.txt) を読み、各テンプレートのソースを miwidgets.com から取得して保存します。ウィジェットを作るときは、テンプレートの `data` の値だけを書き換え、HTML・CSS・JavaScript・デザインは変更しません。
+Muse は [register.txt](register.txt) を読み、各テンプレートのソースをこのリポジトリ(GitHub)から取得して保存します。ウィジェットを作るときは、テンプレートの `data` の値だけを書き換え、HTML・CSS・JavaScript・デザインは変更しません。
 
 ## テンプレート一覧
 
@@ -44,7 +44,7 @@ Muse は [register.txt](register.txt) を読み、各テンプレートのソー
 
 利用したいテンプレートの HTML をコピーまたはダウンロードし、Muse でウィジェットを作成する際のひな形として使ってください。表示する内容は、用途に合わせて書き換えられます。
 
-更新を確認する場合は、利用のたびに [version.txt](https://miwidgets.com/version.txt) を読み、前回と番号が変わっていればテンプレートを再取得してください。ページ全体を取得せずに確認できます。
+更新を確認する場合は、利用のたびに [version.txt](https://raw.githubusercontent.com/tesjapangk-dotcom/miwidgets/main/version.txt) を読み、前回と番号が変わっていればテンプレートを再取得してください。ページ全体を取得せずに確認できます。
 
 ## サンプル
 
